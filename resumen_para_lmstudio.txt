@@ -1,0 +1,106 @@
+============================================================
+BLOQUE 1 — TAMAÑO Y COMPLEJIDAD CICLOMÁTICA
+============================================================
+Carpeta analizada : /home/leonidas/Documentos/proyecto_v1.2_ORIGINAL
+Fecha             : 2026-05-14
+
+Extensión  Archivos      LOC     SLOC
+--------------------------------------
+.jsx             25     4165     3731
+.css              1       80       73
+.html             3      409      372
+.js               7      627      528
+--------------------------------------
+TOTAL            36     5281     4704
+
+Funciones JS analizadas : 80
+CC promedio             : 3.94
+CC máximo               : 65
+Funciones riesgo Medio/Alto: 15
+
+Top 8 funciones de mayor riesgo:
+  Riesgo     CC  Función  (Archivo:Línea)
+  Alto       65  UserProfilePage (UserProfilePage.jsx:26)
+  Alto       19  LoginPage (LoginPage.jsx:14)
+  Alto       11  BikesWithGpsMap (AdminDashboardPage.jsx:43)
+  Alto       11  toggleStolenStatus (UserProfilePage.jsx:311)
+  Alto       11  EditBikeForm (UserProfilePage.jsx:651)
+  Alto       11  Header (Header.jsx:9)
+  Medio      10  StolenBikesMap (UserProfilePage.jsx:781)
+  Medio      10  handleSubmit (LoginPage.jsx:25)
+
+============================================================
+BLOQUE 2 — PUNTOS DE FUNCIÓN (IFPUG) e ISO 25010
+============================================================
+Componente   Simple   Media  Compleja    UFP
+------------------------------------------
+EI (Formularios)        13       2         0     47
+EO (Reportes)            3      12         3     93
+EQ (Consultas)           2       3         0     18
+EIF (Interfaces)         0       5         0     35
+ILF (Entidades)         60       1         0    430
+------------------------------------------
+UFP sin ajustar                               623
+VAF (ΣGSCi=50)                             1.1500
+FP Ajustados                               716.45
+
+ISO 25010 — Calificaciones automáticas:
+  Característica                   Barra  Cal  Nivel
+  ------------------------------------------------------
+  Adecuación Funcional             █████    5  Excelente
+    Evidencia: 8 páginas, 15 componentes, auth=True, realtime=True, validación=True
+  Eficiencia de Desempeño          ███░░    3  Aceptable
+    Evidencia: lazy=False, memoización=False, async/await=True, websocket=True
+  Compatibilidad                   ████░    4  Bueno
+    Evidencia: HTTPS=True, diseño_responsive=True
+  Usabilidad                       █████    5  Excelente
+    Evidencia: UI_library=True, responsive=True, animaciones=True, accesibilidad=True
+  Fiabilidad                       █████    5  Excelente
+    Evidencia: try/catch=26, error_handlers=3, validación=True, tests=True
+  Seguridad                        ████░    4  Bueno
+    Evidencia: HTTPS=True, localStorage_auth=True, validación_entrada=True, CSRF=Fals
+  Mantenibilidad                   █████    5  Excelente
+    Evidencia: directorios=9, componentes=15, CC_promedio=3.9, tests=True
+  Portabilidad                     ███░░    3  Aceptable
+    Evidencia: responsive=True, Docker=False, env_config=False, CI/CD=False
+
+  Promedio general : 4.25/5.0
+  Nivel global     : BUENO
+
+============================================================
+BLOQUE 3 — ESTIMACIÓN COCOMO 81
+============================================================
+Modo COCOMO      : Empotrado
+Razón del modo   : KLOC=4.7 ≥ 300 o señales de requisitos rígidos detectadas
+SLOC             : 4,704
+KLOC             : 4.7040
+EAF total        : 0.6178
+
+Esfuerzo Nominal  :    23.08 Person-Months
+Esfuerzo Ajustado :    14.26 Person-Months
+Tiempo Desarrollo :     5.85 Meses
+Personal Necesario:     2.44 Personas
+Productividad     :      330 SLOC/Person-Month
+
+Factores EAF detectados automáticamente:
+  Factor                                             Nivel          Mult
+  ----------------------------------------------------------------------
+  RELY                                               Nominal        1.00
+  DATA                                               Alto           1.08
+  CPLX                                               Bajo           0.85
+  ACAP                                               Alto           0.86
+  PCAP                                               Alto           0.86
+  MODP                                               Alto           0.91
+  TOOL                                               Nominal        1.00
+  LEXP                                               Nominal        1.00
+  AEXP                                               Nominal        1.00
+  VEXP                                               Nominal        1.00
+  VIRT                                               Nominal        1.00
+  TIME                                               Nominal        1.00
+  STOR                                               Nominal        1.00
+  TURN                                               Nominal        1.00
+  SCED                                               Nominal        1.00
+
+============================================================
+FIN DEL RESUMEN DE AUDITORÍA
+============================================================

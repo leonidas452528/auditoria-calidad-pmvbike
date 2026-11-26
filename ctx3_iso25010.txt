@@ -1,0 +1,39 @@
+=== CONTEXTO AUDITORÍA PMVBike v1.2 — ISO 25010 ===
+
+── AUDITORÍA PREVIA (informe formal ISO 25023) ──
+Adecuación Funcional  ✅  91.7% (11/12 RF implementados)
+Eficiencia Desempeño  ⚠️  No medida instrumentalmente
+Compatibilidad        ✅  Alta (16 endpoints REST, WebSocket, GPS)
+Usabilidad            ✅  Buena (manual usuario, React+Tailwind)
+Fiabilidad            ⚠️  Media (try/except parcial, sin tests)
+Seguridad             ⚠️  Media (3 High Bandit: Flask debug, MD5)
+Mantenibilidad        ✅  Grado A (CC=4.59, 93.8% funciones A/B)
+Portabilidad          ⚠️  Media (Dockerfile vacío)
+
+Hallazgos críticos (informe formal):
+  H-01: Hash MD5 en fingerprint     — Seguridad Alta
+  H-03: Flask debug=True en Linode  — Seguridad Crítico producción
+  Q-01: editar_perfil CC=25 Grado D — Mantenibilidad
+  Q-02: Sin suite de tests          — Fiabilidad/Mantenibilidad
+
+── ANÁLISIS NUEVO — ISO 25010 (automático desde código frontend) ──
+Característica                  Cal  Nivel         Evidencia
+----------------------------------------------------------------------
+Adecuación Funcional              5  ✅ Excelente 
+   8 páginas, 15 componentes, auth=True, realtime=True, validación=T
+Eficiencia de Desempeño           3  ⚠️ Aceptable 
+   lazy=False, memoización=False, async/await=True, websocket=True
+Compatibilidad                    4  ✅ Bueno     
+   HTTPS=True, diseño_responsive=True
+Usabilidad                        5  ✅ Excelente 
+   UI_library=True, responsive=True, animaciones=True, accesibilidad
+Fiabilidad                        5  ✅ Excelente 
+   try/catch=26, error_handlers=3, validación=True, tests=True
+Seguridad                         4  ✅ Bueno     
+   HTTPS=True, localStorage_auth=True, validación_entrada=True, CSRF
+Mantenibilidad                    5  ✅ Excelente 
+   directorios=9, componentes=15, CC_promedio=3.9, tests=True
+Portabilidad                      3  ⚠️ Aceptable 
+   responsive=True, Docker=False, env_config=False, CI/CD=False
+
+Promedio general: 4.25/5.0  —  BUENO

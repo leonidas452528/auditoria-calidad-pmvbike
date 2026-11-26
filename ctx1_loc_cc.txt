@@ -1,0 +1,39 @@
+=== CONTEXTO AUDITORÍA PMVBike v1.2 — LOC y Complejidad ===
+
+── AUDITORÍA PREVIA (informe formal) ──
+Resumen CC (Radon — informe formal):
+  Total funciones analizadas : 96
+  CC promedio                : 4.59 — Grado A (Excelente)
+  Grado A (CC 1-5)  : 76 funciones (79.2%)
+  Grado B (CC 6-10) : 14 funciones (14.6%)
+  Grado C (CC 11-15): 5 funciones  (5.2%)
+  Grado D (CC 16-25): 1 función    (1.0%) — editar_perfil CC=25
+
+LOC informe formal (backend Python):
+  app.py              : 1219 LOC | 901 SLOC
+  app_from_linode.py  :  707 LOC | 532 SLOC
+  otros archivos      :  639 LOC | 477 SLOC
+  TOTAL core Python   : 2565 LOC | 1910 SLOC
+
+── ANÁLISIS NUEVO (scripts automáticos — frontend React) ──
+SLOC total frontend : 4704
+LOC total frontend  : 5281
+Archivos analizados : 36
+
+Distribución:
+  .jsx    : 25 archivos | LOC=4165 | SLOC=3731
+  .css    : 1 archivos | LOC=80 | SLOC=73
+  .html   : 3 archivos | LOC=409 | SLOC=372
+  .js     : 7 archivos | LOC=627 | SLOC=528
+
+CC frontend (JSX/JS):
+  Funciones analizadas : 80
+  CC promedio          : 3.94
+  CC máximo            : 65
+  Riesgo Medio/Alto    : 15
+  Top funciones críticas:
+    Alto   CC= 65  UserProfilePage [UserProfilePage.jsx:26]
+    Alto   CC= 19  LoginPage [LoginPage.jsx:14]
+    Alto   CC= 11  BikesWithGpsMap [AdminDashboardPage.jsx:43]
+    Alto   CC= 11  toggleStolenStatus [UserProfilePage.jsx:311]
+    Alto   CC= 11  EditBikeForm [UserProfilePage.jsx:651]

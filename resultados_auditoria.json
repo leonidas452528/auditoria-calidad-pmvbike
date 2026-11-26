@@ -1,0 +1,1556 @@
+{
+  "script1_complejidad": {
+    "carpeta_analizada": "/home/leonidas/Documentos/proyecto_v1.2_ORIGINAL",
+    "fecha_analisis": "2026-05-14T23:41:28.076396",
+    "resumen_archivos": {
+      ".jsx": {
+        "archivos": 25,
+        "loc": 4165,
+        "sloc": 3731
+      },
+      ".css": {
+        "archivos": 1,
+        "loc": 80,
+        "sloc": 73
+      },
+      ".html": {
+        "archivos": 3,
+        "loc": 409,
+        "sloc": 372
+      },
+      ".ts": {
+        "archivos": 0,
+        "loc": 0,
+        "sloc": 0
+      },
+      ".tsx": {
+        "archivos": 0,
+        "loc": 0,
+        "sloc": 0
+      },
+      ".js": {
+        "archivos": 7,
+        "loc": 627,
+        "sloc": 528
+      }
+    },
+    "totales": {
+      "archivos": 36,
+      "loc_total": 5281,
+      "sloc_total": 4704
+    },
+    "funciones_js": [
+      {
+        "nombre": "handleViteOverlay",
+        "archivo": "vite.config.js",
+        "linea_inicio": 27,
+        "complejidad_ciclomatica": 6,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "ProtectedRoute",
+        "archivo": "App.jsx",
+        "linea_inicio": 10,
+        "complejidad_ciclomatica": 5,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "AppRoutes",
+        "archivo": "App.jsx",
+        "linea_inicio": 28,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "App",
+        "archivo": "App.jsx",
+        "linea_inicio": 56,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "cn",
+        "archivo": "utils.js",
+        "linea_inicio": 4,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "AuthProvider",
+        "archivo": "AuthContext.jsx",
+        "linea_inicio": 5,
+        "complejidad_ciclomatica": 3,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "login",
+        "archivo": "AuthContext.jsx",
+        "linea_inicio": 23,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "logout",
+        "archivo": "AuthContext.jsx",
+        "linea_inicio": 28,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "useAuth",
+        "archivo": "AuthContext.jsx",
+        "linea_inicio": 40,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "ServicesPage",
+        "archivo": "ServicesPage.jsx",
+        "linea_inicio": 9,
+        "complejidad_ciclomatica": 5,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "StatCard",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 19,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "BikesWithGpsMap",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 43,
+        "complejidad_ciclomatica": 11,
+        "nivel_riesgo": "Alto"
+      },
+      {
+        "nombre": "BikesTable",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 89,
+        "complejidad_ciclomatica": 7,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "GpsDevicesTable",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 143,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "AssignGpsModal",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 189,
+        "complejidad_ciclomatica": 5,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "EditBikeModal",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 228,
+        "complejidad_ciclomatica": 3,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleEditBike",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 231,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "AdminDashboardPage",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 313,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "fetchDashboardData",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 328,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleDeleteBike",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 362,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleDeleteGps",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 395,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleAssignGpsConfirm",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 425,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleUnlinkGps",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 469,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "openAssignGpsModal",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 500,
+        "complejidad_ciclomatica": 2,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleEditBike",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 508,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "openEditBikeModal",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 539,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "fetchStolenBikes",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 544,
+        "complejidad_ciclomatica": 4,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "UserProfilePage",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 26,
+        "complejidad_ciclomatica": 65,
+        "nivel_riesgo": "Alto"
+      },
+      {
+        "nombre": "fetchProfileData",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 155,
+        "complejidad_ciclomatica": 6,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "handleEditProfile",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 199,
+        "complejidad_ciclomatica": 3,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "saveBikesToLocalStorage",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 219,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleAddBike",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 223,
+        "complejidad_ciclomatica": 9,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "handleEditBike",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 259,
+        "complejidad_ciclomatica": 6,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "handleDeleteBike",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 292,
+        "complejidad_ciclomatica": 4,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "toggleStolenStatus",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 311,
+        "complejidad_ciclomatica": 11,
+        "nivel_riesgo": "Alto"
+      },
+      {
+        "nombre": "openEditModal",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 349,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleDownloadQR",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 354,
+        "complejidad_ciclomatica": 4,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "UserInfo",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 482,
+        "complejidad_ciclomatica": 3,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "AddBikeForm",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 526,
+        "complejidad_ciclomatica": 5,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleInputChange",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 535,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleFileChange",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 540,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleSubmit",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 544,
+        "complejidad_ciclomatica": 5,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "EditBikeForm",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 651,
+        "complejidad_ciclomatica": 11,
+        "nivel_riesgo": "Alto"
+      },
+      {
+        "nombre": "handleInputChange",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 665,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleFileChange",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 670,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleSubmit",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 674,
+        "complejidad_ciclomatica": 5,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "StolenBikesMap",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 781,
+        "complejidad_ciclomatica": 10,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "UserProfilePageContent",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 836,
+        "complejidad_ciclomatica": 8,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "EditProfileModal",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 925,
+        "complejidad_ciclomatica": 8,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "handleInputChange",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 935,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleFileChange",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 940,
+        "complejidad_ciclomatica": 2,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleSubmit",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 952,
+        "complejidad_ciclomatica": 2,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "AboutPage",
+        "archivo": "AboutPage.jsx",
+        "linea_inicio": 8,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "HomePage",
+        "archivo": "HomePage.jsx",
+        "linea_inicio": 10,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "ContactPage",
+        "archivo": "ContactPage.jsx",
+        "linea_inicio": 10,
+        "complejidad_ciclomatica": 2,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleChange",
+        "archivo": "ContactPage.jsx",
+        "linea_inicio": 20,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleSubmit",
+        "archivo": "ContactPage.jsx",
+        "linea_inicio": 25,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "LoginPage",
+        "archivo": "LoginPage.jsx",
+        "linea_inicio": 14,
+        "complejidad_ciclomatica": 19,
+        "nivel_riesgo": "Alto"
+      },
+      {
+        "nombre": "handleSubmit",
+        "archivo": "LoginPage.jsx",
+        "linea_inicio": 25,
+        "complejidad_ciclomatica": 10,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "HeroSection",
+        "archivo": "LandingPage.jsx",
+        "linea_inicio": 12,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "HowItWorksSection",
+        "archivo": "LandingPage.jsx",
+        "linea_inicio": 73,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "BenefitsSection",
+        "archivo": "LandingPage.jsx",
+        "linea_inicio": 113,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "ContactSection",
+        "archivo": "LandingPage.jsx",
+        "linea_inicio": 150,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "LandingPage",
+        "archivo": "LandingPage.jsx",
+        "linea_inicio": 208,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleContactSubmit",
+        "archivo": "LandingPage.jsx",
+        "linea_inicio": 236,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "Header",
+        "archivo": "Header.jsx",
+        "linea_inicio": 9,
+        "complejidad_ciclomatica": 11,
+        "nivel_riesgo": "Alto"
+      },
+      {
+        "nombre": "handleScroll",
+        "archivo": "Header.jsx",
+        "linea_inicio": 17,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "handleLogout",
+        "archivo": "Header.jsx",
+        "linea_inicio": 55,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "Footer",
+        "archivo": "Footer.jsx",
+        "linea_inicio": 6,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "Badge",
+        "archivo": "badge.jsx",
+        "linea_inicio": 25,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "Toaster",
+        "archivo": "toaster.jsx",
+        "linea_inicio": 12,
+        "complejidad_ciclomatica": 3,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "generateId",
+        "archivo": "use-toast.js",
+        "linea_inicio": 6,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "toast",
+        "archivo": "use-toast.js",
+        "linea_inicio": 37,
+        "complejidad_ciclomatica": 2,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "update",
+        "archivo": "use-toast.js",
+        "linea_inicio": 40,
+        "complejidad_ciclomatica": 2,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "dismiss",
+        "archivo": "use-toast.js",
+        "linea_inicio": 48,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "useToast",
+        "archivo": "use-toast.js",
+        "linea_inicio": 68,
+        "complejidad_ciclomatica": 3,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "HeroSection",
+        "archivo": "HeroSection.jsx",
+        "linea_inicio": 7,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "TestimonialsSection",
+        "archivo": "TestimonialsSection.jsx",
+        "linea_inicio": 6,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "CtaSection",
+        "archivo": "CtaSection.jsx",
+        "linea_inicio": 7,
+        "complejidad_ciclomatica": 2,
+        "nivel_riesgo": "Bajo"
+      },
+      {
+        "nombre": "FeaturesSection",
+        "archivo": "FeaturesSection.jsx",
+        "linea_inicio": 6,
+        "complejidad_ciclomatica": 1,
+        "nivel_riesgo": "Bajo"
+      }
+    ],
+    "funciones_alto_riesgo": [
+      {
+        "nombre": "handleViteOverlay",
+        "archivo": "vite.config.js",
+        "linea_inicio": 27,
+        "complejidad_ciclomatica": 6,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "BikesWithGpsMap",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 43,
+        "complejidad_ciclomatica": 11,
+        "nivel_riesgo": "Alto"
+      },
+      {
+        "nombre": "BikesTable",
+        "archivo": "AdminDashboardPage.jsx",
+        "linea_inicio": 89,
+        "complejidad_ciclomatica": 7,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "UserProfilePage",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 26,
+        "complejidad_ciclomatica": 65,
+        "nivel_riesgo": "Alto"
+      },
+      {
+        "nombre": "fetchProfileData",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 155,
+        "complejidad_ciclomatica": 6,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "handleAddBike",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 223,
+        "complejidad_ciclomatica": 9,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "handleEditBike",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 259,
+        "complejidad_ciclomatica": 6,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "toggleStolenStatus",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 311,
+        "complejidad_ciclomatica": 11,
+        "nivel_riesgo": "Alto"
+      },
+      {
+        "nombre": "EditBikeForm",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 651,
+        "complejidad_ciclomatica": 11,
+        "nivel_riesgo": "Alto"
+      },
+      {
+        "nombre": "StolenBikesMap",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 781,
+        "complejidad_ciclomatica": 10,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "UserProfilePageContent",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 836,
+        "complejidad_ciclomatica": 8,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "EditProfileModal",
+        "archivo": "UserProfilePage.jsx",
+        "linea_inicio": 925,
+        "complejidad_ciclomatica": 8,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "LoginPage",
+        "archivo": "LoginPage.jsx",
+        "linea_inicio": 14,
+        "complejidad_ciclomatica": 19,
+        "nivel_riesgo": "Alto"
+      },
+      {
+        "nombre": "handleSubmit",
+        "archivo": "LoginPage.jsx",
+        "linea_inicio": 25,
+        "complejidad_ciclomatica": 10,
+        "nivel_riesgo": "Medio"
+      },
+      {
+        "nombre": "Header",
+        "archivo": "Header.jsx",
+        "linea_inicio": 9,
+        "complejidad_ciclomatica": 11,
+        "nivel_riesgo": "Alto"
+      }
+    ]
+  },
+  "script2_puntos_funcion_iso25010": {
+    "carpeta_proyecto": "/home/leonidas/Documentos/proyecto_v1.2_ORIGINAL",
+    "fecha_analisis": "2026-05-14T23:41:45.822919",
+    "archivos_analizados": 42,
+    "puntos_de_funcion": {
+      "componentes": {
+        "EI": {
+          "items": [
+            {
+              "nombre": "form_1",
+              "archivo": "AdminDashboardPage.jsx",
+              "campos": 6,
+              "complejidad": "Simple"
+            },
+            {
+              "nombre": "form_2",
+              "archivo": "AdminDashboardPage.jsx",
+              "campos": 6,
+              "complejidad": "Simple"
+            },
+            {
+              "nombre": "form_3",
+              "archivo": "AdminDashboardPage.jsx",
+              "campos": 6,
+              "complejidad": "Simple"
+            },
+            {
+              "nombre": "form_4",
+              "archivo": "AdminDashboardPage.jsx",
+              "campos": 6,
+              "complejidad": "Simple"
+            },
+            {
+              "nombre": "form_5",
+              "archivo": "AdminDashboardPage.jsx",
+              "campos": 6,
+              "complejidad": "Simple"
+            },
+            {
+              "nombre": "handleSubmit",
+              "archivo": "UserProfilePage.jsx",
+              "campos": 14,
+              "complejidad": "Simple"
+            },
+            {
+              "nombre": "handleSubmit",
+              "archivo": "UserProfilePage.jsx",
+              "campos": 14,
+              "complejidad": "Simple"
+            },
+            {
+              "nombre": "handleSubmit",
+              "archivo": "UserProfilePage.jsx",
+              "campos": 14,
+              "complejidad": "Simple"
+            },
+            {
+              "nombre": "form_4",
+              "archivo": "UserProfilePage.jsx",
+              "campos": 14,
+              "complejidad": "Simple"
+            },
+            {
+              "nombre": "form_5",
+              "archivo": "UserProfilePage.jsx",
+              "campos": 14,
+              "complejidad": "Simple"
+            },
+            {
+              "nombre": "handleSubmit",
+              "archivo": "ContactPage.jsx",
+              "campos": 4,
+              "complejidad": "Media"
+            },
+            {
+              "nombre": "handleSubmit",
+              "archivo": "LoginPage.jsx",
+              "campos": 4,
+              "complejidad": "Simple"
+            },
+            {
+              "nombre": "form_2",
+              "archivo": "LoginPage.jsx",
+              "campos": 4,
+              "complejidad": "Simple"
+            },
+            {
+              "nombre": "handleContactSubmit",
+              "archivo": "LandingPage.jsx",
+              "campos": 4,
+              "complejidad": "Media"
+            },
+            {
+              "nombre": "form_1",
+              "archivo": "gps-tracker.js",
+              "campos": 0,
+              "complejidad": "Simple"
+            }
+          ],
+          "detalle": {
+            "conteo": {
+              "Simple": 13,
+              "Media": 2,
+              "Compleja": 0
+            },
+            "total_ponderado": 47
+          }
+        },
+        "EO": {
+          "items": [
+            {
+              "nombre": "app.py",
+              "archivo": "app.py",
+              "tablas": 0,
+              "listas": 0,
+              "dashboard": true,
+              "chart": false,
+              "exporta": true,
+              "complejidad": "Media"
+            },
+            {
+              "nombre": "App.jsx",
+              "archivo": "App.jsx",
+              "tablas": 0,
+              "listas": 0,
+              "dashboard": true,
+              "chart": false,
+              "exporta": true,
+              "complejidad": "Media"
+            },
+            {
+              "nombre": "ServicesPage.jsx",
+              "archivo": "ServicesPage.jsx",
+              "tablas": 0,
+              "listas": 3,
+              "dashboard": false,
+              "chart": true,
+              "exporta": true,
+              "complejidad": "Compleja"
+            },
+            {
+              "nombre": "AdminDashboardPage.jsx",
+              "archivo": "AdminDashboardPage.jsx",
+              "tablas": 2,
+              "listas": 4,
+              "dashboard": true,
+              "chart": false,
+              "exporta": true,
+              "complejidad": "Compleja"
+            },
+            {
+              "nombre": "UserProfilePage.jsx",
+              "archivo": "UserProfilePage.jsx",
+              "tablas": 0,
+              "listas": 3,
+              "dashboard": false,
+              "chart": false,
+              "exporta": true,
+              "complejidad": "Media"
+            },
+            {
+              "nombre": "AboutPage.jsx",
+              "archivo": "AboutPage.jsx",
+              "tablas": 0,
+              "listas": 4,
+              "dashboard": false,
+              "chart": false,
+              "exporta": true,
+              "complejidad": "Media"
+            },
+            {
+              "nombre": "ContactPage.jsx",
+              "archivo": "ContactPage.jsx",
+              "tablas": 0,
+              "listas": 2,
+              "dashboard": false,
+              "chart": false,
+              "exporta": true,
+              "complejidad": "Media"
+            },
+            {
+              "nombre": "Notificaciones/LoginPage.jsx",
+              "archivo": "LoginPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "nombre": "LandingPage.jsx",
+              "archivo": "LandingPage.jsx",
+              "tablas": 0,
+              "listas": 2,
+              "dashboard": true,
+              "chart": false,
+              "exporta": true,
+              "complejidad": "Media"
+            },
+            {
+              "nombre": "Header.jsx",
+              "archivo": "Header.jsx",
+              "tablas": 0,
+              "listas": 2,
+              "dashboard": true,
+              "chart": false,
+              "exporta": true,
+              "complejidad": "Media"
+            },
+            {
+              "nombre": "Footer.jsx",
+              "archivo": "Footer.jsx",
+              "tablas": 0,
+              "listas": 3,
+              "dashboard": false,
+              "chart": false,
+              "exporta": true,
+              "complejidad": "Media"
+            },
+            {
+              "nombre": "table.jsx",
+              "archivo": "table.jsx",
+              "tablas": 1,
+              "listas": 0,
+              "dashboard": false,
+              "chart": false,
+              "exporta": true,
+              "complejidad": "Media"
+            },
+            {
+              "nombre": "Notificaciones/toaster.jsx",
+              "archivo": "toaster.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "nombre": "Notificaciones/use-toast.js",
+              "archivo": "use-toast.js",
+              "complejidad": "Simple"
+            },
+            {
+              "nombre": "TestimonialsSection.jsx",
+              "archivo": "TestimonialsSection.jsx",
+              "tablas": 0,
+              "listas": 2,
+              "dashboard": false,
+              "chart": false,
+              "exporta": true,
+              "complejidad": "Media"
+            },
+            {
+              "nombre": "FeaturesSection.jsx",
+              "archivo": "FeaturesSection.jsx",
+              "tablas": 0,
+              "listas": 1,
+              "dashboard": false,
+              "chart": true,
+              "exporta": true,
+              "complejidad": "Compleja"
+            },
+            {
+              "nombre": "gps-test.html",
+              "archivo": "gps-test.html",
+              "tablas": 0,
+              "listas": 2,
+              "dashboard": false,
+              "chart": false,
+              "exporta": false,
+              "complejidad": "Media"
+            },
+            {
+              "nombre": "tracker.html",
+              "archivo": "tracker.html",
+              "tablas": 0,
+              "listas": 2,
+              "dashboard": false,
+              "chart": false,
+              "exporta": false,
+              "complejidad": "Media"
+            }
+          ],
+          "detalle": {
+            "conteo": {
+              "Simple": 3,
+              "Media": 12,
+              "Compleja": 3
+            },
+            "total_ponderado": 93
+          }
+        },
+        "EQ": {
+          "items": [
+            {
+              "endpoint": "query/AdminDashboardPage.jsx",
+              "archivo": "AdminDashboardPage.jsx",
+              "busqueda": true,
+              "complejidad": "Media"
+            },
+            {
+              "endpoint": "perfil",
+              "archivo": "UserProfilePage.jsx",
+              "busqueda": true,
+              "complejidad": "Media"
+            },
+            {
+              "endpoint": "query/use-toast.js",
+              "archivo": "use-toast.js",
+              "busqueda": true,
+              "complejidad": "Media"
+            },
+            {
+              "endpoint": "dispositivo/ubicaciones/${deviceId}",
+              "archivo": "gps-test.html",
+              "busqueda": false,
+              "complejidad": "Simple"
+            },
+            {
+              "endpoint": ".serverUrl}/registrargps",
+              "archivo": "gps-tracker.js",
+              "busqueda": false,
+              "complejidad": "Simple"
+            }
+          ],
+          "detalle": {
+            "conteo": {
+              "Simple": 2,
+              "Media": 3,
+              "Compleja": 0
+            },
+            "total_ponderado": 18
+          }
+        },
+        "EIF": {
+          "items": [
+            {
+              "interfaz": "cdnjs.cloudflare.com",
+              "complejidad": "Media"
+            },
+            {
+              "interfaz": "pmvbike.shop",
+              "complejidad": "Media"
+            },
+            {
+              "interfaz": "www.openstreetmap.org",
+              "complejidad": "Media"
+            },
+            {
+              "interfaz": "images.unsplash.com",
+              "complejidad": "Media"
+            },
+            {
+              "interfaz": "Socket.io / WebSocket (tiempo real)",
+              "complejidad": "Media"
+            }
+          ],
+          "detalle": {
+            "conteo": {
+              "Simple": 0,
+              "Media": 5,
+              "Compleja": 0
+            },
+            "total_ponderado": 35
+          }
+        },
+        "ILF": {
+          "items": [
+            {
+              "entidad": "Entidad:pages",
+              "archivo": "tailwind.config.js",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:components",
+              "archivo": "tailwind.config.js",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:app",
+              "archivo": "tailwind.config.js",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:get_bike_qr",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:registro",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:perfil",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:html",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:registrargps",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:datosgps",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:log",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:foto",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:png",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:reportar_robo",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:reportar_recuperacion",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:agregar_bicicleta",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:bicicletas_robadas",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:borrar_bicicleta",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:asignar_dispositivo",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:desvincular_dispositivo",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:admin",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:editar_bicicleta",
+              "archivo": "app_from_linode.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:usr",
+              "archivo": "init_db.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:ver_qr",
+              "archivo": "app.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:dispositivo",
+              "archivo": "app.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:jpeg",
+              "archivo": "app.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:gif",
+              "archivo": "app.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:webp",
+              "archivo": "app.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:heic",
+              "archivo": "app.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:heif",
+              "archivo": "app.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:jpg",
+              "archivo": "app.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:editar_perfil",
+              "archivo": "app.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:borrar_gps",
+              "archivo": "app.py",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:home",
+              "archivo": "ecosystem.config.js",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:venv",
+              "archivo": "ecosystem.config.js",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:python",
+              "archivo": "ecosystem.config.js",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:toaster",
+              "archivo": "App.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:contexts",
+              "archivo": "App.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:profile",
+              "archivo": "App.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:client",
+              "archivo": "main.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "AuthContext",
+              "archivo": "AuthContext.jsx",
+              "complejidad": "Media"
+            },
+            {
+              "entidad": "Entidad:button",
+              "archivo": "ServicesPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Lista:allBikes",
+              "archivo": "AdminDashboardPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Lista:gpsDevices",
+              "archivo": "AdminDashboardPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Lista:stolenBikes",
+              "archivo": "AdminDashboardPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:card",
+              "archivo": "AdminDashboardPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:table",
+              "archivo": "AdminDashboardPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:badge",
+              "archivo": "AdminDashboardPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:label",
+              "archivo": "AdminDashboardPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:input",
+              "archivo": "AdminDashboardPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:dist",
+              "archivo": "AdminDashboardPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:ajax",
+              "archivo": "AdminDashboardPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:leaflet",
+              "archivo": "AdminDashboardPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:images",
+              "archivo": "AdminDashboardPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:copyright",
+              "archivo": "AdminDashboardPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:json",
+              "archivo": "AdminDashboardPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Lista:bikes",
+              "archivo": "UserProfilePage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:svg",
+              "archivo": "LoginPage.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:lib",
+              "archivo": "Header.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:terms",
+              "archivo": "Footer.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:privacy",
+              "archivo": "Footer.jsx",
+              "complejidad": "Simple"
+            },
+            {
+              "entidad": "Entidad:toast",
+              "archivo": "toaster.jsx",
+              "complejidad": "Simple"
+            }
+          ],
+          "detalle": {
+            "conteo": {
+              "Simple": 60,
+              "Media": 1,
+              "Compleja": 0
+            },
+            "total_ponderado": 430
+          }
+        }
+      },
+      "UFP_sin_ajustar": 623,
+      "GSC_suma": 50,
+      "GSC_valores": {
+        "Comunicación de datos": 4,
+        "Procesamiento distribuido": 3,
+        "Rendimiento": 2,
+        "Configuración del equipo": 3,
+        "Tasa de transacciones": 5,
+        "Entrada de datos en línea": 5,
+        "Eficiencia del usuario final": 4,
+        "Actualización en línea": 4,
+        "Procesamiento complejo": 3,
+        "Reusabilidad": 5,
+        "Facilidad de instalación": 2,
+        "Facilidad de operación": 3,
+        "Múltiples sitios": 3,
+        "Facilidad de cambios": 4
+      },
+      "VAF": 1.15,
+      "FP_ajustados": 716.45
+    },
+    "iso_25010": {
+      "calificaciones": {
+        "Adecuación Funcional": {
+          "calificacion": 5,
+          "nivel": "Excelente",
+          "justificacion": "8 páginas, 15 componentes, auth=True, realtime=True, validación=True"
+        },
+        "Eficiencia de Desempeño": {
+          "calificacion": 3,
+          "nivel": "Aceptable",
+          "justificacion": "lazy=False, memoización=False, async/await=True, websocket=True"
+        },
+        "Compatibilidad": {
+          "calificacion": 4,
+          "nivel": "Bueno",
+          "justificacion": "HTTPS=True, diseño_responsive=True"
+        },
+        "Usabilidad": {
+          "calificacion": 5,
+          "nivel": "Excelente",
+          "justificacion": "UI_library=True, responsive=True, animaciones=True, accesibilidad=True"
+        },
+        "Fiabilidad": {
+          "calificacion": 5,
+          "nivel": "Excelente",
+          "justificacion": "try/catch=26, error_handlers=3, validación=True, tests=True"
+        },
+        "Seguridad": {
+          "calificacion": 4,
+          "nivel": "Bueno",
+          "justificacion": "HTTPS=True, localStorage_auth=True, validación_entrada=True, CSRF=False"
+        },
+        "Mantenibilidad": {
+          "calificacion": 5,
+          "nivel": "Excelente",
+          "justificacion": "directorios=9, componentes=15, CC_promedio=3.9, tests=True"
+        },
+        "Portabilidad": {
+          "calificacion": 3,
+          "nivel": "Aceptable",
+          "justificacion": "responsive=True, Docker=False, env_config=False, CI/CD=False"
+        }
+      },
+      "promedio_general": 4.25,
+      "nivel_calidad_global": "BUENO"
+    }
+  },
+  "script3_cocomo81": {
+    "carpeta_proyecto": "/home/leonidas/Documentos/proyecto_v1.2_ORIGINAL",
+    "fecha_analisis": "2026-05-14T23:42:57.746146",
+    "modo_cocomo": "Empotrado",
+    "razon_modo": "KLOC=4.7 ≥ 300 o señales de requisitos rígidos detectadas",
+    "SLOC": 4704,
+    "parametros_modelo": {
+      "a": 3.6,
+      "b": 1.2,
+      "c": 2.5,
+      "d": 0.32
+    },
+    "factores_costo_EAF": {
+      "RELY": {
+        "nivel": "Nominal",
+        "multiplicador": 1.0,
+        "justificacion": "Manejo de errores moderado (26 try/catch)"
+      },
+      "DATA": {
+        "nivel": "Alto",
+        "multiplicador": 1.08,
+        "justificacion": "56 entidades/endpoints detectados"
+      },
+      "CPLX": {
+        "nivel": "Bajo",
+        "multiplicador": 0.85,
+        "justificacion": "CC promedio = 3.9"
+      },
+      "ACAP": {
+        "nivel": "Alto",
+        "multiplicador": 0.86,
+        "justificacion": "Estructura modular: 9 dirs, 15 componentes"
+      },
+      "PCAP": {
+        "nivel": "Alto",
+        "multiplicador": 0.86,
+        "justificacion": "CC bajo (3.9) + patrones modernos detectados"
+      },
+      "MODP": {
+        "nivel": "Alto",
+        "multiplicador": 0.91,
+        "justificacion": "Arquitectura modular (9 dirs, 15 componentes)"
+      },
+      "TOOL": {
+        "nivel": "Nominal",
+        "multiplicador": 1.0,
+        "justificacion": "No se encontró package.json"
+      },
+      "LEXP": {
+        "nivel": "Nominal",
+        "multiplicador": 1.0,
+        "justificacion": "React Hooks detectados"
+      },
+      "AEXP": {
+        "nivel": "Nominal",
+        "multiplicador": 1.0,
+        "justificacion": "Dominio de aplicación detectado en el código"
+      },
+      "VEXP": {
+        "nivel": "Nominal",
+        "multiplicador": 1.0,
+        "justificacion": "Entorno web estándar (navegador)"
+      },
+      "VIRT": {
+        "nivel": "Nominal",
+        "multiplicador": 1.0,
+        "justificacion": "Plataforma web estable"
+      },
+      "TIME": {
+        "nivel": "Nominal",
+        "multiplicador": 1.0,
+        "justificacion": "Sin restricciones de tiempo de respuesta detectadas"
+      },
+      "STOR": {
+        "nivel": "Nominal",
+        "multiplicador": 1.0,
+        "justificacion": "Sin restricciones de almacenamiento detectadas"
+      },
+      "TURN": {
+        "nivel": "Nominal",
+        "multiplicador": 1.0,
+        "justificacion": "Entorno de desarrollo web estándar"
+      },
+      "SCED": {
+        "nivel": "Nominal",
+        "multiplicador": 1.0,
+        "justificacion": "Sin restricciones de agenda detectadas en el código"
+      }
+    },
+    "metricas": {
+      "KLOC": 4.704,
+      "EAF": 0.617847,
+      "esfuerzo_nominal_PM": 23.08,
+      "esfuerzo_ajustado_PM": 14.26,
+      "TDEV_meses": 5.85,
+      "personal_necesario": 2.44,
+      "productividad_SLOC_PM": 330.0
+    }
+  }
+}

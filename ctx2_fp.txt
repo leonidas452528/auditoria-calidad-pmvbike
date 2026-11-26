@@ -1,0 +1,24 @@
+=== CONTEXTO AUDITORÍA PMVBike v1.2 — Puntos de Función ===
+
+── CONTEXTO DEL SISTEMA ──
+Sistema: PMVBike v1.2 — plataforma GPS antirrobo de bicicletas
+Stack  : Flask (backend) + React/Vite (frontend) + MongoDB + Arduino GPS
+Usuarios: ciudadanos propietarios de bicicletas + administradores ECSAN
+Funcionalidades principales (12 identificadas en manual):
+  Registro, login, perfil, agregar bicicleta, editar bicicleta,
+  eliminar bicicleta, generar QR, reportar robo, reportar recuperación,
+  mapa bicicletas robadas, gestión GPS, panel administración
+
+── ANÁLISIS NUEVO — Puntos de Función IFPUG (automático) ──
+Tipo                  Simple   Media  Compleja    UFP
+----------------------------------------------------
+EI (Formularios)          13       2         0     47
+EO (Reportes)              3      12         3     93
+EQ (Consultas)             2       3         0     18
+EIF (Interfaces)           0       5         0     35
+ILF (Entidades)           60       1         0    430
+----------------------------------------------------
+UFP sin ajustar : 623
+GSC suma        : 50  (escala 0-70)
+VAF             : 1.15  (rango 0.65-1.35)
+FP Ajustados    : 716.45

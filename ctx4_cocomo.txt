@@ -1,0 +1,34 @@
+=== CONTEXTO AUDITORÍA PMVBike v1.2 — COCOMO 81 ===
+
+── AUDITORÍA PREVIA (informe formal — COCOMO II Post-Architecture) ──
+Modelo     : COCOMO II Post-Architecture (Boehm 2000)
+KSLOC      : 1.910  (backend Python core)
+Exponent B : 1.1323
+ΠEM (EAF)  : 0.886
+Esfuerzo   : ~5.4 Person-Months
+Duración   : ~6.4 meses
+Equipo     : ~1 persona (+ colaboración puntual)
+Costo ref. : ~COP 21,600,000 (jr. dev Colombia 2025)
+Validación : esfuerzo real ≈ 2 devs × 4 meses × 0.5 dedicación = 4 PM
+             COCOMO II estima 5.4 PM → conservadoramente coherente
+
+── ANÁLISIS NUEVO — COCOMO 81 (automático desde código frontend) ──
+Modo       : Empotrado
+Razón      : KLOC=4.7 ≥ 300 o señales de requisitos rígidos detectadas
+Parámetros : a=3.6 b=1.2 c=2.5 d=0.32
+SLOC       : 4,704  (frontend JSX/JS/CSS/HTML)
+KLOC       : 4.704
+EAF total  : 0.6178
+
+Esfuerzo Nominal  : 23.08 PM
+Esfuerzo Ajustado : 14.26 PM
+Tiempo Desarrollo : 5.85 meses
+Personal Necesario: 2.44 personas
+Productividad     : 330 SLOC/PM
+
+Factores EAF que más impactan (≠ 1.00):
+  CPLX                                   Bajo         ×0.85
+  ACAP                                   Alto         ×0.86
+  PCAP                                   Alto         ×0.86
+  MODP                                   Alto         ×0.91
+  DATA                                   Alto         ×1.08
